@@ -19,7 +19,16 @@ The code of these projects is private.
 
 ## What I work with
 
-TypeScript, React, Next.js, Node.js, PostgreSQL, Docker
+| Area | Tools |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript, SQL, HTML, CSS |
+| **Frontend** | React, Next.js, Vite, Tailwind CSS, TanStack Query, React Router, React Hook Form, Zod, Nx |
+| **Backend** | Node.js, NestJS, Express, Fastify, REST APIs, Socket.IO, LiveKit |
+| **Databases** | PostgreSQL, Prisma, Drizzle ORM |
+| **Infrastructure** | Docker, Traefik, Dokploy, Cloudflare R2, GitHub Actions |
+| **Testing** | Playwright, Vitest, Testing Library |
+| **AI** | Anthropic API, Claude Code |
+| **Integrations** | Telegram bots, Google Analytics |
 
 ## Services
 
