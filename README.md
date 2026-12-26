@@ -22,13 +22,17 @@ The code of these projects is private.
 | Area | Tools |
 | --- | --- |
 | **Languages** | TypeScript, JavaScript, SQL, HTML, CSS |
-| **Frontend** | React, Next.js, Vite, Tailwind CSS, TanStack Query, React Router, React Hook Form, Zod, Nx |
-| **Backend** | Node.js, NestJS, Express, Fastify, REST APIs, Socket.IO, LiveKit |
-| **Databases** | PostgreSQL, Prisma, Drizzle ORM |
-| **Infrastructure** | Docker, Traefik, Dokploy, Cloudflare R2, GitHub Actions |
-| **Testing** | Playwright, Vitest, Testing Library |
+| **Frontend** | React, Next.js, Vite, Nx, Tailwind CSS, Material UI, Storybook, React Router, React Hook Form, Zod |
+| **State and data** | TanStack Query, Zustand, Redux, Redux-Saga, Apollo Client |
+| **Backend** | Node.js, NestJS, Express, Fastify, REST APIs, GraphQL (Apollo Server) |
+| **Real time** | Socket.IO, SignalR, LiveKit |
+| **Databases** | PostgreSQL, MongoDB, Prisma, Drizzle ORM, Mongoose |
+| **Sign-in** | JWT, Passport, Azure MSAL, AWS Cognito |
+| **Payments** | Stripe, LiqPay |
+| **Infrastructure** | Docker, Traefik, Dokploy, Linux VPS, GitHub Actions, Cloudflare R2, MinIO, Sentry |
+| **Testing** | Playwright, Vitest, Jest, React Testing Library, MSW |
 | **AI** | Anthropic API, Claude Code |
-| **Integrations** | Telegram bots, Google Analytics |
+| **Integrations** | Telegram bots, Chess.com, Google Analytics |
 
 ## Services
 
