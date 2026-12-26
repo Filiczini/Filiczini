@@ -1,6 +1,6 @@
 # Hi, I'm Oleksandr
 
-Fullstack JavaScript Engineer at Sigma Software, based in Batumi, Georgia. I also build websites, online shops, Telegram bots and CRMs for businesses.
+Fullstack JavaScript engineer based in Batumi, Georgia. I work at Sigma Software and build websites, online shops, Telegram bots and CRMs for businesses.
 
 [![My portfolio, filiczini.online](https://filiczini.online/og-en.jpg)](https://filiczini.online/)
 
